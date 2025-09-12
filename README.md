@@ -1,32 +1,34 @@
-# Privacy Maze – React MVP
+🔐 Intent Privacy Maze React MVP
 
-A minimal, deploy-ready version of the Privacy Maze game (React + Vite + Tailwind + Framer Motion).
+A lightweight MVP built with React + Vite + TailwindCSS + Framer Motion, exploring interactive UI/UX for privacy-driven experiences.
 
-## Run locally
+⚡ Tech Stack
 
-```bash
-npm install
-npm run dev
-```
+React 18 – Component-based UI
 
-## Build
+Vite 5 – Fast bundler & dev server
 
-```bash
-npm run build
-npm run preview
-```
+TailwindCSS 3 – Utility-first CSS styling
 
-## Deploy to Vercel
+Framer Motion 11 – Animations & transitions
 
-1. Push this folder to a GitHub repo.
-2. In Vercel: **New Project → Import** your repo.
-3. Framework Preset: **Vite** (auto-detected).
-4. Build Command: `npm run build`
-5. Output Directory: `dist`
-6. Environment: none required.
+PostCSS + Autoprefixer – Styling pipeline
 
-> Optional: `vercel.json` is included to pin settings.
+📂 Project Structure
+privacy-maze-react/
+├── index.html          # Entry HTML
+├── package.json        # Project metadata & dependencies
+├── postcss.config.js   # PostCSS + Autoprefixer
+├── tailwind.config.js  # TailwindCSS setup
+├── vite.config.js      # Vite + React config
+├── vercel.json         # Deployment settings
+└── src/                # React components & app logic
+    └── main.jsx        # App entry point
 
-### Controls
-- Arrow keys / WASD or on-screen arrows.
-- Collect ≥2 shares and reach **E**. Bump into **D** to solve the sequence puzzle.
+Game app link:- https://privacy-maze.vercel.app/
+
+👤 Author
+
+NR Raihan https://x.com/nrraihan391
+
+🔥 Privacy Maze MVP shows how privacy-focused interactions can be prototyped with modern web tools.
